@@ -42,7 +42,7 @@
     "date": "21 November 2026",
     "items": [
       "A new switch in Settings, Notifications from closed clones, is off by default. When it is on, Duo Clone keeps one silent notification and apps in your copies receive their messages while they are closed. It uses some extra battery.",
-      "Notifications from a copy now carry the clone's name and number: the header reads Duo Clone, then the app and Clone #1, and the clone's name comes before the title.",
+      "Notifications from a copy now carry the clone's name and number before the title, for example Work #2 · New message. In a one-to-one chat on Android 9 and later they come before the sender's name.",
       "Apps in copies can now receive push messages while they run and run their scheduled background work, which apps use for notifications and sync.",
       "Apps that start part of themselves in a separate process, such as a chat app's widget engine, no longer close when you open them in a copy.",
       "Sign-in flows that pass through a web page, as in some social apps, now come back to the copy instead of leaving it, and apps that wait for background work to end finish it the way Android does, so logging out no longer hangs.",

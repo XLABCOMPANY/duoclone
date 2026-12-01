@@ -91,7 +91,7 @@
     "@id": "https://duoclone.com/#app"
    },
    "inLanguage": "en",
-   "wordCount": 1175
+   "wordCount": 1180
   },
   {
    "@type": "BreadcrumbList",
@@ -176,7 +176,7 @@
 <p><strong>When the setting is on, Duo Clone starts the service again after the phone boots and after Duo Clone itself is updated.</strong> An update stops a running service, and a reboot ends everything, so without this step notifications would stop silently until you opened the app. Android 15 forbids a <code>BOOT_COMPLETED</code> receiver from starting <code>dataSync</code>, <code>camera</code>, <code>mediaPlayback</code>, <code>phoneCall</code>, <code>mediaProjection</code> and <code>microphone</code> services. <code>specialUse</code> is not among them, so the push service may start at boot.</p>
 
 <h2 id="which-copy-is-it">How does a notification say which copy it is from?</h2>
-<p><strong>Duo Clone puts the copy's name and number before the notification title, for example "Chat #1 · Alex".</strong> The first version put this text in the notification's header line next to the app name. Some phone makers' interfaces do not show that header line for chat notifications, so the name moved into the title, the one text every notification shade shows. The name goes first because a long title is cut at the end. In a one-to-one chat the sender's name is the title, so the copy's name goes in front of the sender.</p>
+<p><strong>Duo Clone puts the copy's name and number before the notification title, for example "Chat #1 · Alex".</strong> The first version put this text in the notification's header line next to the app name. Some phone makers' interfaces do not show that header line for chat notifications, so the name moved into the title, the one text every notification shade shows. The name goes first because a long title is cut at the end. In a one-to-one chat the sender's name is the title, so on Android 9 and later the copy's name goes in front of the sender.</p>
 <p>The name is the one you gave the copy, or the app's name if you did not, followed by the copy number. Text the app sets itself is kept after the copy's name.</p>
 
 <h2 id="scheduled-work">What about scheduled background work?</h2>
