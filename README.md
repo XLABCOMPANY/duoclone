@@ -5,7 +5,7 @@
 <h1 align="center">Duo Clone</h1>
 
 <p align="center">
-  The official developer repository for Duo Clone, an Android app cloner for running two or more accounts of the same app on one phone.
+  The official developer repository for Duo Clone, an Android app cloner for running multiple accounts of the same app on one phone.
 </p>
 
 <p align="center">
@@ -16,13 +16,13 @@
 
 ---
 
-Duo Clone lets you clone an app you already use, sign in with a second account in the copy, and keep your work and personal accounts apart. It is developed by [XLAB](https://xlabcompany.com/). This repository holds the developer page, the release notes and the developer notes, and it is the place to report bugs.
+Duo Clone lets you clone an app you already use, sign in with a different account in each copy, and keep work, personal and shop accounts apart. It is developed by [XLAB](https://xlabcompany.com/). This repository holds the developer page, the release notes and the developer notes, and it is the place to report bugs.
 
 > **Official channel.** Duo Clone is [published on Google Play](https://play.google.com/store/apps/details?id=com.xlab.duoclone&referrer=utm_source%3Dgithub.com%26utm_medium%3Dweb%26utm_campaign%3Dduoclone%26utm_content%3Dreadme), its official channel. This page does not offer an APK download.
 
 ## What Duo Clone does
 
-- **Clones apps you already have**, so you can use two accounts or more of the same app at the same time.
+- **Clones apps you already have**, so you can use multiple accounts of the same app at the same time.
 - **Groups copies by Account.** Apps in the same Account share one Google sign-in; a new Account gets its own.
 - **Private Space** hides copies behind a fingerprint or PIN lock.
 - **Encrypted backup** saves a copy to a password-protected file you can restore later.
