@@ -11,14 +11,14 @@
 <p align="center">
   <a href="https://xlabcompany.github.io/duoclone/"><img src="https://img.shields.io/badge/developer%20page-xlabcompany.github.io%2Fduoclone-00a95c" alt="Developer page"></a>
   <img src="https://img.shields.io/badge/platform-Android%206%20to%2016-0e2a1f" alt="Platform: Android 6 to 16">
-  <img src="https://img.shields.io/badge/official%20channel-Google%20Play-ff48b0" alt="Official channel: Google Play">
+  <a href="https://play.google.com/store/apps/details?id=com.xlab.duoclone&amp;referrer=utm_source%3Dgithub.com%26utm_medium%3Dweb%26utm_campaign%3Dduoclone%26utm_content%3Dbadge"><img src="https://img.shields.io/badge/official%20channel-Google%20Play-ff48b0" alt="Official channel: Google Play"></a>
 </p>
 
 ---
 
 Duo Clone lets you clone an app you already use, sign in with a second account in the copy, and keep your work and personal accounts apart. It is developed by [XLAB](https://xlabcompany.com/). This repository holds the developer page, the release notes and the developer notes, and it is the place to report bugs.
 
-> **Official channel.** Google Play is the official channel for Duo Clone. This page does not offer an APK download.
+> **Official channel.** Duo Clone is [published on Google Play](https://play.google.com/store/apps/details?id=com.xlab.duoclone&referrer=utm_source%3Dgithub.com%26utm_medium%3Dweb%26utm_campaign%3Dduoclone%26utm_content%3Dreadme), its official channel. This page does not offer an APK download.
 
 ## What Duo Clone does
 
