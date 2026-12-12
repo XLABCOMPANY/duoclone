@@ -375,7 +375,7 @@ def build():
 </section>''')
     cl = {'path': 'changelog/', 'source': 'generated',
           'title': f'Duo Clone Changelog – Release Notes {releases[-1]["version"]} to {latest["version"]}',
-          'description': f'Release notes for Duo Clone {releases[-1]["version"]} to {latest["version"]}: bulk clone, account names and colors, custom layout, Google sign-in in copies, large backups.'}
+          'description': f'Release notes for Duo Clone {releases[-1]["version"]} to {latest["version"]}: 32-bit apps in clones, bulk clone, account names and colors, custom layout, Google sign-in in copies.'}
     body = f'''<section class="list-head">
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../">Home</a></li><li aria-current="page">Changelog</li></ol></nav>

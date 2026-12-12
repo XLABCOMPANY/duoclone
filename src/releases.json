@@ -1,5 +1,18 @@
 [
   {
+    "version": "0.1.61",
+    "build": 70,
+    "date": "13 December 2026",
+    "items": [
+      "Apps that only have 32-bit code now open in a clone. Duo Clone asks you once to install a small free helper, Duo Clone 32-bit Support. It has no screens of its own, and a 32-bit clone is marked 32-bit in your list.",
+      "The helper can also be installed or updated from Settings, under 32-bit support. It works only on phones that can still run 32-bit apps.",
+      "Notifications, backup, restore, moving a clone and the Google account of an Account work the same for 32-bit clones.",
+      "When you make many copies of one app, the slider now goes up to 100 and you can type any number. Above 100, Duo Clone asks you to confirm first.",
+      "Clones of some games that load extra code at start no longer close on Android 14 and newer.",
+      "Fixed clones that closed at start on some phones."
+    ]
+  },
+  {
     "version": "0.1.57",
     "build": 66,
     "date": "12 December 2026",
