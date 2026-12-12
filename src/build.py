@@ -375,7 +375,7 @@ def build():
 </section>''')
     cl = {'path': 'changelog/', 'source': 'generated',
           'title': f'Duo Clone Changelog – Release Notes {releases[-1]["version"]} to {latest["version"]}',
-          'description': f'Release notes for Duo Clone {releases[-1]["version"]} to {latest["version"]}: Clear data, closed-clone notifications, Google sign-in in copies, large backups, badge menu, new theme.'}
+          'description': f'Release notes for Duo Clone {releases[-1]["version"]} to {latest["version"]}: bulk clone, account names and colors, custom layout, Google sign-in in copies, large backups.'}
     body = f'''<section class="list-head">
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../">Home</a></li><li aria-current="page">Changelog</li></ol></nav>
@@ -391,7 +391,7 @@ def build():
              'name': 'Duo Clone changelog', 'isPartOf': {'@id': WEBSITE_ID}, 'about': {'@id': APP_ID}, 'inLanguage': 'en',
              'dateModified': '2026-11-27'}, crumbs([('Home', ''), ('Changelog', 'changelog/')])]
     write('changelog/', page(cl, body, 1, graph, 'changelog.png', 'changelog/'))
-    built.append(('changelog/', '2026-11-27', 0))
+    built.append(('changelog/', '2026-12-12', 0))
 
     # Home
     home = pages['home']
@@ -403,7 +403,7 @@ def build():
              'inLanguage': 'en', 'dateModified': '2026-11-27'}]
     home['ogAlt'] = 'Duo Clone app icon printed in green and pink on paper, with the words Duo Clone developer page'
     write('', page(home, body, 0, graph, 'home.png', ''))
-    built.append(('', '2026-11-27', 0))
+    built.append(('', '2026-12-12', 0))
 
     # 404
     nf = {'path': '404.html', 'source': 'generated', 'title': 'Page not found – Duo Clone developer page',

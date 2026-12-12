@@ -1,5 +1,19 @@
 [
   {
+    "version": "0.1.57",
+    "build": 66,
+    "date": "12 December 2026",
+    "items": [
+      "Select several apps on the add screen to clone many apps into several accounts in one step, with the Plus and Unlimited plans. Clones are made one at a time and a notification shows the progress. You can leave the app while it runs.",
+      "Each account can have its own name and color. Open an account's menu and tap Name and color, or go to Settings and then Accounts. The name and color also show in Duo Space.",
+      "The Layout button on the clones page sets the view, the number of columns, the order, tile borders and whether copies of the same app are grouped together. Paid plans get all of these choices.",
+      "Pressing Back on the first screen of a clone now opens Duo Clone. After you tap a notification from a clone, Back returns to the right screen.",
+      "A clone moved to another account keeps its PIN lock, name and color.",
+      "Settings has a new section, Explore other apps.",
+      "The update dialog now shows short notes about what changed. Long notes fold after four lines, with Show more and Show less."
+    ]
+  },
+  {
     "version": "0.1.37",
     "build": 40,
     "date": "25 November 2026",

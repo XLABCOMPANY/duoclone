@@ -29,18 +29,23 @@ Duo Clone lets you clone an app you already use, sign in with a different accoun
 - **Memory and storage per copy**, with force stop and clear cache.
 - **Quick switch** between running copies from a quiet notification or a floating bubble.
 - **Custom icon and name** for each copy, to keep it private on your home screen.
+- **Account names and colors**, so each group of copies is easy to tell apart.
+- **Bulk clone** makes copies of several apps in several accounts in one step.
 - **23 languages**, with light and dark themes.
 
 Good to know: apps that ask not to run in a virtual space cannot be cloned, including many banking and payment apps. Copies keep accounts apart but share one Android user ID, so they are separate logins, not a security sandbox. Google sign-in inside copies uses [microG](https://github.com/microg/GmsCore), an open-source project under the Apache License 2.0.
 
 ## Latest release
 
-**Version 0.1.37 (build 40), 25 November 2026**
+**Version 0.1.57 (build 66), 12 December 2026**
 
-- A copy with a lot of data now backs up. Backups are written in pieces, so a copy of a few hundred megabytes no longer fails, and restore reads the file straight from where you saved it. Backup files from earlier versions still restore.
-- When the phone or the folder you picked is out of space, a backup or restore now says Not enough free storage for the backup and tells you to free some space and try again.
+- Select several apps on the add screen to clone many apps into several accounts in one step, with the Plus and Unlimited plans.
+- Each account can have its own name and color.
+- The Layout button on the clones page sets the columns, the order, tile borders and the grouping of copies of the same app.
+- Pressing Back on the first screen of a clone now opens Duo Clone.
+- A clone moved to another account keeps its PIN lock, name and color.
 
-Since 0.1.30 you also got Clear data for a single copy, Notifications from closed clones, Sign in with Google inside copies and a menu on the clone badge.
+The full list for this version is in the changelog.
 
 Every version, newest first: [Duo Clone changelog](https://xlabcompany.github.io/duoclone/changelog/).
 
