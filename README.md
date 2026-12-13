@@ -40,9 +40,10 @@ Good to know: apps that ask not to run in a virtual space cannot be cloned, incl
 
 ## Latest release
 
-**Version 0.1.68 (build 77), 13 December 2026**
+**Version 0.1.70 (build 79), 14 December 2026**
 
-- New in the APK build: apps and games that only have 32-bit code now open on phones without 32-bit support, such as Galaxy S24 and Pixel 7 and newer.
+- When a cloned app stops, Duo Clone tells you and offers to reopen it.
+- Fixes clones closing on some OPPO, realme and OnePlus phones.
 - Other fixes and improvements.
 
 The full list for this version is in the changelog.
