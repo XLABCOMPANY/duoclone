@@ -1,5 +1,35 @@
 [
   {
+    "version": "0.1.67",
+    "build": 76,
+    "date": "13 December 2026",
+    "items": [
+      "New: select many clones or accounts on the clones page and stop, clear data, reset or delete them at once. One confirm says what goes, a long run shows its progress and can be cancelled, and anything that fails is listed with Try again.",
+      "Select every copy of one app from its group header, or search for it and tap Select all. On the Accounts tab, select a range of account numbers, such as 10 to 40.",
+      "Rename, color, notifications on or off, move to Private Space and repair also work on many clones in one step.",
+      "Turning the phone no longer closes the new clone setup or drops what you selected."
+    ]
+  },
+  {
+    "version": "0.1.66",
+    "build": 75,
+    "date": "13 December 2026",
+    "items": [
+      "Games and apps that use Google sign-in now sign in with the Google account you chose before, without asking at every start.",
+      "Fixed 32-bit clones that did not open, or closed at Google sign-in, on some phones."
+    ]
+  },
+  {
+    "version": "0.1.65",
+    "build": 74,
+    "date": "13 December 2026",
+    "items": [
+      "The number of copies you type now goes from 1 to 100, like the slider.",
+      "Fixed the Create button staying grey in the clone setup.",
+      "The account you pick stays picked while the clone setup is open."
+    ]
+  },
+  {
     "version": "0.1.64",
     "build": 73,
     "date": "13 December 2026",

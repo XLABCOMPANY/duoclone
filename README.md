@@ -32,6 +32,7 @@ Duo Clone lets you clone an app you already use, sign in with a different accoun
 - **Account names and colors**, so each group of copies is easy to tell apart.
 - **Bulk clone** makes copies of several apps in several accounts in one step.
 - **Any account number**: add an app straight into account 70 without making the ones before it.
+- **Bulk actions**: select many clones or accounts and stop, clear, reset or delete them in one step.
 - **Apps with only 32-bit code** run in a clone through a small free helper.
 - **23 languages**, with light and dark themes.
 
@@ -39,12 +40,12 @@ Good to know: apps that ask not to run in a virtual space cannot be cloned, incl
 
 ## Latest release
 
-**Version 0.1.64 (build 73), 13 December 2026**
+**Version 0.1.67 (build 76), 13 December 2026**
 
-- Add app in an account's menu puts an app straight into that account.
-- When you clone, you can pick any account number, for example account 70, without making the accounts before it.
-- More copies of one app go up from the account you picked.
-- The copies slider has a bigger handle, and the 32-bit label on clones is smaller.
+- Select many clones or accounts and stop, clear data, reset or delete them at once.
+- Select every copy of one app, or a range of account numbers such as 10 to 40.
+- Rename, color, notifications and repair also work on many clones in one step.
+- Turning the phone no longer closes the new clone setup.
 
 The full list for this version is in the changelog.
 
