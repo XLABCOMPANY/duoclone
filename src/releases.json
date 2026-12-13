@@ -1,5 +1,37 @@
 [
   {
+    "version": "0.1.64",
+    "build": 73,
+    "date": "13 December 2026",
+    "items": [
+      "New: Add app in an account's menu puts an app straight into that account.",
+      "New: when you clone, you can pick any account number, for example account 70, without making the accounts before it. Type the number or tap it in a grid of your accounts.",
+      "More copies of one app now go up from the account you picked (70, 71, 72) instead of going back to the first free account.",
+      "The copies slider has a bigger handle that is easier to drag.",
+      "The 32-bit label on clones is smaller and quieter."
+    ]
+  },
+  {
+    "version": "0.1.63",
+    "build": 72,
+    "date": "13 December 2026",
+    "items": [
+      "The 32-bit helper is now a tiny download and gets its fixes with Duo Clone updates."
+    ]
+  },
+  {
+    "version": "0.1.62",
+    "build": 71,
+    "date": "13 December 2026",
+    "items": [
+      "Fixed a Google account that showed up in another app of the same account after the 32-bit update.",
+      "New: Reset Account in the account menu clears every app in it and signs it out of Google.",
+      "New: Clear app data on a clone starts that copy over and keeps the account's Google sign-in.",
+      "A clone opens by itself once the 32-bit helper is installed.",
+      "Fixed Back going in a loop in some clones on Android 16."
+    ]
+  },
+  {
     "version": "0.1.61",
     "build": 70,
     "date": "13 December 2026",

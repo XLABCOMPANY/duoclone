@@ -31,6 +31,7 @@ Duo Clone lets you clone an app you already use, sign in with a different accoun
 - **Custom icon and name** for each copy, to keep it private on your home screen.
 - **Account names and colors**, so each group of copies is easy to tell apart.
 - **Bulk clone** makes copies of several apps in several accounts in one step.
+- **Any account number**: add an app straight into account 70 without making the ones before it.
 - **Apps with only 32-bit code** run in a clone through a small free helper.
 - **23 languages**, with light and dark themes.
 
@@ -38,13 +39,12 @@ Good to know: apps that ask not to run in a virtual space cannot be cloned, incl
 
 ## Latest release
 
-**Version 0.1.61 (build 70), 13 December 2026**
+**Version 0.1.64 (build 73), 13 December 2026**
 
-- Apps that only have 32-bit code now open in a clone. Duo Clone asks you once to install a small free helper, Duo Clone 32-bit Support.
-- The helper can also be installed or updated from Settings, under 32-bit support.
-- When you make many copies of one app, the slider goes up to 100 and you can type any number.
-- Clones of some games no longer close on Android 14 and newer.
-- Fixed clones that closed at start on some phones.
+- Add app in an account's menu puts an app straight into that account.
+- When you clone, you can pick any account number, for example account 70, without making the accounts before it.
+- More copies of one app go up from the account you picked.
+- The copies slider has a bigger handle, and the 32-bit label on clones is smaller.
 
 The full list for this version is in the changelog.
 
