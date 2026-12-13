@@ -40,12 +40,10 @@ Good to know: apps that ask not to run in a virtual space cannot be cloned, incl
 
 ## Latest release
 
-**Version 0.1.67 (build 76), 13 December 2026**
+**Version 0.1.68 (build 77), 13 December 2026**
 
-- Select many clones or accounts and stop, clear data, reset or delete them at once.
-- Select every copy of one app, or a range of account numbers such as 10 to 40.
-- Rename, color, notifications and repair also work on many clones in one step.
-- Turning the phone no longer closes the new clone setup.
+- New in the APK build: apps and games that only have 32-bit code now open on phones without 32-bit support, such as Galaxy S24 and Pixel 7 and newer.
+- Other fixes and improvements.
 
 The full list for this version is in the changelog.
 
