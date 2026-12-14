@@ -40,10 +40,10 @@ Good to know: apps that ask not to run in a virtual space cannot be cloned, incl
 
 ## Latest release
 
-**Version 0.1.70 (build 79), 14 December 2026**
+**Version 0.1.71 (build 80), 14 December 2026**
 
-- When a cloned app stops, Duo Clone tells you and offers to reopen it.
-- Fixes clones closing on some OPPO, realme and OnePlus phones.
+- Google sign-in no longer closes clones of some apps, such as TikTok.
+- In the APK build, Gmail clones now show your Google account.
 - Other fixes and improvements.
 
 The full list for this version is in the changelog.
