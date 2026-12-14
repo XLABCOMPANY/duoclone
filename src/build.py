@@ -1,6 +1,9 @@
 """Builds the static GitHub Pages site in docs/ from src/pages/*.html and src/releases.json.
 
 Each page file starts with a JSON header, then a line with ---, then the page body.
+New app version: add it at the top of src/releases.json, then run this script. It rewrites the changelog, the home
+page "Latest release", the sitemap and the README "Latest release" block. Never edit docs/ by hand: the next build
+overwrites it.
 Run: python3 src/build.py        (then python3 src/og.py to redraw the Open Graph images)
 No dependencies beyond the Python standard library.
 """
@@ -422,9 +425,23 @@ def build():
     urls = ''.join(f'  <url><loc>{SITE}{p}</loc><lastmod>{m}</lastmod></url>\n' for p, m, _ in sorted(built))
     (DOCS / 'sitemap.xml').write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')
     (DOCS / 'robots.txt').write_text(f'User-agent: *\nAllow: /\n\nSitemap: {SITE}sitemap.xml\n')
+    write_readme_release(latest)
     for p, _, w in built:
         if w:
             print(f'{p:45} {w} words')
+
+
+def write_readme_release(r: dict):
+    """Rewrites the README "Latest release" block from releases.json, so one entry there updates the changelog,
+    the home page and the README together. An entry may carry "readme": a shorter list for the README."""
+    readme = ROOT / 'README.md'
+    text = readme.read_text()
+    items = '\n'.join(f'- {i}' for i in r.get('readme', r['items']))
+    block = (f'## Latest release\n\n**Version {r["version"]} (build {r["build"]}), {r["date"]}**\n\n{items}\n\n'
+             'The full list for this version is in the changelog.\n\n')
+    new, n = re.subn(r'## Latest release\n.*?The full list for this version is in the changelog\.\n\n', lambda _: block, text, flags=re.S)
+    assert n == 1, 'README.md: Latest release block not found'
+    readme.write_text(new)
 
 
 def write(path: str, text: str):
