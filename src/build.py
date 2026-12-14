@@ -7,7 +7,7 @@ No dependencies beyond the Python standard library.
 import html
 import json
 import re
-from datetime import date
+from datetime import date, datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -277,6 +277,8 @@ def build():
         'copy-number-right-to-left-text': ['android-15-16-app-cloners', 'push-notifications-in-app-clones', 'how-app-copies-stay-separate'],
     }
     latest = releases[0]
+    # Home and changelog change with each release, so their sitemap lastmod follows the newest release date.
+    release_day = datetime.strptime(latest['date'], '%d %B %Y').date().isoformat()
     built = []
 
     def new_notes_line() -> str:
@@ -375,7 +377,7 @@ def build():
 </section>''')
     cl = {'path': 'changelog/', 'source': 'generated',
           'title': f'Duo Clone Changelog – Release Notes {releases[-1]["version"]} to {latest["version"]}',
-          'description': f'Release notes for Duo Clone {releases[-1]["version"]} to {latest["version"]}: bulk actions on many clones, any account number, 32-bit apps in clones, bulk clone, account names and colors.'}
+          'description': f'Release notes for Duo Clone {releases[-1]["version"]} to {latest["version"]}: crash notice with Reopen, 32-bit apps on 64-bit-only phones, bulk actions on many clones, any account number.'}
     body = f'''<section class="list-head">
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../">Home</a></li><li aria-current="page">Changelog</li></ol></nav>
@@ -391,7 +393,7 @@ def build():
              'name': 'Duo Clone changelog', 'isPartOf': {'@id': WEBSITE_ID}, 'about': {'@id': APP_ID}, 'inLanguage': 'en',
              'dateModified': '2026-11-27'}, crumbs([('Home', ''), ('Changelog', 'changelog/')])]
     write('changelog/', page(cl, body, 1, graph, 'changelog.png', 'changelog/'))
-    built.append(('changelog/', '2026-12-12', 0))
+    built.append(('changelog/', release_day, 0))
 
     # Home
     home = pages['home']
@@ -403,7 +405,7 @@ def build():
              'inLanguage': 'en', 'dateModified': '2026-11-27'}]
     home['ogAlt'] = 'Duo Clone app icon printed in green and pink on paper, with the words Duo Clone developer page'
     write('', page(home, body, 0, graph, 'home.png', ''))
-    built.append(('', '2026-12-12', 0))
+    built.append(('', release_day, 0))
 
     # 404
     nf = {'path': '404.html', 'source': 'generated', 'title': 'Page not found – Duo Clone developer page',
