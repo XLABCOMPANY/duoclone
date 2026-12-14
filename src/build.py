@@ -265,7 +265,7 @@ def build():
     # The four first notes keep their order and their related-notes links. Newer notes come first on the index.
     old_order = ['notes-require-secure-env', 'notes-how-app-copies-stay-separate', 'notes-android-15-16-app-cloners',
                  'notes-microg-in-an-app-cloner']
-    new_order = ['notes-chunked-backup-encryption', 'notes-push-notifications-in-app-clones',
+    new_order = ['notes-when-a-cloned-app-crashes', 'notes-chunked-backup-encryption', 'notes-push-notifications-in-app-clones',
                  'notes-foreground-service-types-app-cloner', 'notes-biometric-prompts-in-app-clones',
                  'notes-copy-number-right-to-left-text']
     old_notes = [pages[k] for k in old_order]
@@ -273,6 +273,7 @@ def build():
     by_slug = {n['path'].strip('/').split('/')[-1]: n for n in notes}
     # Hand-picked related notes for the newer notes; the older ones keep "the first three others" among themselves.
     related_slugs = {
+        'when-a-cloned-app-crashes': ['how-app-copies-stay-separate', 'require-secure-env', 'android-15-16-app-cloners'],
         'chunked-backup-encryption': ['foreground-service-types-app-cloner', 'how-app-copies-stay-separate', 'push-notifications-in-app-clones'],
         'push-notifications-in-app-clones': ['foreground-service-types-app-cloner', 'require-secure-env', 'chunked-backup-encryption'],
         'foreground-service-types-app-cloner': ['push-notifications-in-app-clones', 'chunked-backup-encryption', 'android-15-16-app-cloners'],
@@ -286,6 +287,7 @@ def build():
 
     def new_notes_line() -> str:
         anchors = {
+            'when-a-cloned-app-crashes': 'what happens when a copied app crashes',
             'chunked-backup-encryption': 'how large backups are encrypted in chunks',
             'push-notifications-in-app-clones': 'push notifications for closed copies',
             'foreground-service-types-app-cloner': 'the foreground service types Duo Clone declares',

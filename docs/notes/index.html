@@ -87,54 +87,60 @@
      {
       "@type": "ListItem",
       "position": 1,
+      "url": "https://xlabcompany.github.io/duoclone/notes/when-a-cloned-app-crashes/",
+      "name": "What happens when an app crashes inside an app cloner"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
       "url": "https://xlabcompany.github.io/duoclone/notes/chunked-backup-encryption/",
       "name": "Chunked backup encryption: why large clone backups failed and how Duo Clone fixed it"
      },
      {
       "@type": "ListItem",
-      "position": 2,
+      "position": 3,
       "url": "https://xlabcompany.github.io/duoclone/notes/push-notifications-in-app-clones/",
       "name": "Push notifications in app copies, including copies you have closed"
      },
      {
       "@type": "ListItem",
-      "position": 3,
+      "position": 4,
       "url": "https://xlabcompany.github.io/duoclone/notes/foreground-service-types-app-cloner/",
       "name": "Choosing honest foreground service types in an app cloner"
      },
      {
       "@type": "ListItem",
-      "position": 4,
+      "position": 5,
       "url": "https://xlabcompany.github.io/duoclone/notes/biometric-prompts-in-app-clones/",
       "name": "Fingerprint and face prompts inside an app copy: why they did not show and what changed"
      },
      {
       "@type": "ListItem",
-      "position": 5,
+      "position": 6,
       "url": "https://xlabcompany.github.io/duoclone/notes/copy-number-right-to-left-text/",
       "name": "Keeping the copy number in order next to right-to-left text"
      },
      {
       "@type": "ListItem",
-      "position": 6,
+      "position": 7,
       "url": "https://xlabcompany.github.io/duoclone/notes/require-secure-env/",
       "name": "REQUIRE_SECURE_ENV: how an Android app opts out of app cloners"
      },
      {
       "@type": "ListItem",
-      "position": 7,
+      "position": 8,
       "url": "https://xlabcompany.github.io/duoclone/notes/how-app-copies-stay-separate/",
       "name": "How app copies stay separate, and where the limits are"
      },
      {
       "@type": "ListItem",
-      "position": 8,
+      "position": 9,
       "url": "https://xlabcompany.github.io/duoclone/notes/android-15-16-app-cloners/",
       "name": "What Android 15 and 16 changed for app cloners"
      },
      {
       "@type": "ListItem",
-      "position": 9,
+      "position": 10,
       "url": "https://xlabcompany.github.io/duoclone/notes/microg-in-an-app-cloner/",
       "name": "Shipping microG inside an app cloner: licence, Accounts and limits"
      }
@@ -181,6 +187,14 @@
 <section class="section" style="padding-top:2rem" aria-label="All notes">
   <div class="wrap"><div class="notes-grid">
 <article class="note-card lead">
+  <div class="cover"><img src="../notes/when-a-cloned-app-crashes/copy-stopped-reopen.svg" width="1200" height="630" alt="A copied chat app with a broken frame on the left, an arrow to a notice card that names the copy and shows Reopen and Close buttons" loading="lazy" decoding="async"></div>
+  <div>
+    <p class="meta"><time datetime="2026-12-14">14 December 2026</time> · 6 min read</p>
+    <h2><a href="../notes/when-a-cloned-app-crashes/">What happens when an app crashes inside an app cloner</a></h2>
+    <p>A crash in a copied app used to show up as the cloner crashing. How Android handles an uncaught exception, and how Duo Clone 0.1.70 closes just that copy and offers Reopen.</p>
+  </div>
+</article>
+<article class="note-card">
   <div class="cover"><img src="../notes/chunked-backup-encryption/chunked-backup-chunks.svg" width="1200" height="630" alt="A backup file cut into six numbered chunks, each with its own lock, the last one flagged, and a stray out-of-place chunk crossed out" loading="lazy" decoding="async"></div>
   <div>
     <p class="meta"><time datetime="2026-11-27">27 November 2026</time> · 6 min read</p>
@@ -196,7 +210,7 @@
     <p>How push messages reach an app that runs inside a cloner, why a closed copy needs an opt-in foreground service, and how notifications name the copy they belong to.</p>
   </div>
 </article>
-<article class="note-card">
+<article class="note-card wide">
   <div class="cover"><img src="../notes/foreground-service-types-app-cloner/foreground-service-types.svg" width="1200" height="630" alt="Four service tiles with notification strips and labels: special use for keeping copies, special use for push, data sync for backup, and a pass-through tile" loading="lazy" decoding="async"></div>
   <div>
     <p class="meta"><time datetime="2026-11-27">27 November 2026</time> · 6 min read</p>
@@ -204,7 +218,7 @@
     <p>Why keeping copies alive is not data sync, which type each Duo Clone service declares, and how a copied app&#x27;s own foreground service gets the type it asks for.</p>
   </div>
 </article>
-<article class="note-card wide">
+<article class="note-card half">
   <div class="cover"><img src="../notes/biometric-prompts-in-app-clones/biometric-prompt-copy.svg" width="1200" height="630" alt="A system fingerprint prompt over an app copy, with biometric data kept in a sealed system box and only a yes passing out" loading="lazy" decoding="async"></div>
   <div>
     <p class="meta"><time datetime="2026-11-27">27 November 2026</time> · 5 min read</p>

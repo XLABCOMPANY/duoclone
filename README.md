@@ -63,6 +63,7 @@ How an Android app cloner works underneath, written by the developer:
 - [Choosing honest foreground service types in an app cloner](https://xlabcompany.github.io/duoclone/notes/foreground-service-types-app-cloner/)
 - [Fingerprint and face prompts inside an app copy: why they did not show and what changed](https://xlabcompany.github.io/duoclone/notes/biometric-prompts-in-app-clones/)
 - [Keeping the copy number in order next to right-to-left text](https://xlabcompany.github.io/duoclone/notes/copy-number-right-to-left-text/)
+- [What happens when an app crashes inside an app cloner](https://xlabcompany.github.io/duoclone/notes/when-a-cloned-app-crashes/)
 
 ## Guides on duoclone.com
 

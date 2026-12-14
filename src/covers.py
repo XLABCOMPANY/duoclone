@@ -272,6 +272,29 @@ def bidi() -> str:
                'A copy name in Arabic script with the number sign on the wrong side, and the same name fixed by an isolate')
 
 
+def copy_stopped() -> str:
+    # A copied app that crashed (broken dashed frame, jagged crack) hands over to a notice card that names the copy
+    # and offers Reopen and Close. Generic shapes only.
+    crashed = (f'<g transform="translate(130 200)">' + plate(f'<rect width="150" height="150" rx="34" fill="{PINK}"/>', 12, 9)
+               + app_card(0, 0, 1.25, GREEN, 'chat', dashed=True)
+               + f'<path d="M84 -10 l-18 52 l26 14 l-22 58 l20 10 l-16 50" fill="none" stroke="{INK}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>'
+               + f'<text x="75" y="205" text-anchor="middle" font-family="{SANS}" font-size="26" font-weight="700" fill="{INK}">Chat</text></g>')
+    arrow = (f'<path d="M330 275 h150" stroke="{INK}" stroke-width="6" stroke-linecap="round" stroke-dasharray="4 14"/>'
+             f'<path d="M468 255 l22 20 l-22 20" fill="none" stroke="{INK}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>')
+    notice = (f'<g transform="translate(540 160)">' + plate(f'<rect width="520" height="250" rx="30" fill="{PINK}"/>', 12, 9)
+              + f'<rect width="520" height="250" rx="30" fill="{PAPER}" stroke="{INK}" stroke-width="5"/>'
+              + f'<text x="44" y="78" font-family="{SANS}" font-size="40" font-weight="700" fill="{INK}">Chat stopped</text>'
+              + f'<rect x="200" y="160" width="130" height="58" rx="29" fill="{PAPER2}" stroke="{INK}" stroke-width="4"/>'
+              + f'<text x="265" y="198" text-anchor="middle" font-family="{SANS}" font-size="26" font-weight="700" fill="{INK}">Close</text>'
+              + f'<rect x="346" y="160" width="140" height="58" rx="29" fill="{GREEN}" stroke="{INK}" stroke-width="4"/>'
+              + f'<text x="416" y="198" text-anchor="middle" font-family="{SANS}" font-size="26" font-weight="700" fill="{INK}">Reopen</text></g>')
+    others = ''.join(f'<g transform="translate({x} 470)">' + app_card(0, 0, 0.75, GREEN, g) + '</g>' for x, g in ((600, 'note'), (720, 'camera'), (840, 'key')))
+    still = f'<text x="970" y="530" font-family="{SANS}" font-size="24" font-weight="700" fill="{INK}">still running</text>'
+    sun = f'<circle cx="1090" cy="110" r="64" fill="url(#dots)" opacity="0.85"/>'
+    return svg(sun + crashed + arrow + notice + others + still,
+               'A copied chat app with a cracked frame hands over to a notice that names the copy and offers Close and Reopen, while other copies keep running')
+
+
 COVERS = {
     'notes/require-secure-env/secure-env-opt-out.svg': secure_env,
     'notes/android-15-16-app-cloners/android-15-16-insets.svg': insets,
@@ -282,6 +305,7 @@ COVERS = {
     'notes/foreground-service-types-app-cloner/foreground-service-types.svg': fgs_types,
     'notes/biometric-prompts-in-app-clones/biometric-prompt-copy.svg': biometric,
     'notes/copy-number-right-to-left-text/copy-number-bidi.svg': bidi,
+    'notes/when-a-cloned-app-crashes/copy-stopped-reopen.svg': copy_stopped,
 }
 
 if __name__ == '__main__':

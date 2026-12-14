@@ -1,0 +1,72 @@
+{
+  "path": "notes/when-a-cloned-app-crashes/",
+  "kind": "note",
+  "title": "When an App Crashes Inside an App Cloner",
+  "h1": "What happens when an app crashes inside an app cloner",
+  "description": "Why a crash in a copied app looked like the cloner crashed, how Android handles an uncaught exception, and how Duo Clone 0.1.70 closes just that copy.",
+  "card": "A crash in a copied app used to show up as the cloner crashing. How Android handles an uncaught exception, and how Duo Clone 0.1.70 closes just that copy and offers Reopen.",
+  "published": "2026-12-14",
+  "cover": "copy-stopped-reopen.svg",
+  "coverAlt": "A copied chat app with a broken frame on the left, an arrow to a notice card that names the copy and shows Reopen and Close buttons",
+  "caption": "The copy that crashed closes on its own. If it was on screen, Duo Clone names it and offers to open it again.",
+  "readMinutes": 6
+}
+---
+<p class="answer"><strong>When an app inside Duo Clone crashes, Duo Clone 0.1.70 closes only the copy that crashed, after that app's own crash handling has run.</strong> If the copy was on screen, Duo Clone shows a notice such as "Chat stopped" with Reopen and Close. Before 0.1.70 the same crash went through Android's standard crash handling, which reports it against the app that owns the process; when Android shows its dialog, for example "Duo Clone keeps stopping" after repeated crashes, it names Duo Clone. A bug in the copied app looked like a bug in Duo Clone. The other copies and Duo Clone itself keep running.</p>
+
+<p>This note is for developers who build or test apps that may run inside a cloner, and for users who want to know what the new notice means. It covers why the crash was blamed on the wrong app, what Android does with an uncaught exception, what Duo Clone changed, and what it does not cover.</p>
+
+<h2 id="why-the-cloner-got-the-blame">Why did a crash in a copy look like the cloner crashed?</h2>
+<p><strong>A copied app runs inside a process that belongs to the cloner, so when it crashes, Android records a crash of the cloner and names the cloner in any crash dialog it shows.</strong> Android's crash documentation says that when an app crashes, Android terminates the app's process and lets the user know that the app has stopped. In the Android Open Source Project the dialog appears when the same app crashes again within a short time, titled "<i>app</i> keeps stopping", unless a setting asks for it on the first crash. Android identifies the app by the process, not by the code that threw the exception. In Duo Clone every copy runs in a process Duo Clone starts for it, which is also how the copies stay apart from each other, as the note on <a href="../how-app-copies-stay-separate/">how app copies stay separate</a> explains.</p>
+<p>The result was confusing in a specific way. A user opened a copy of a chat app, the chat app hit a bug of its own, its screens closed, and if it crashed again soon after, the dialog said Duo Clone keeps stopping. The user had no way to tell whether the cloner or the app was at fault, and no direct way back into the copy.</p>
+
+<h2 id="what-android-does">What does Android do with an uncaught exception?</h2>
+<p><strong>When a thread ends with an uncaught exception, the runtime calls one handler; crash reporters wrap the handler that was there before, so the exception travels along a chain whose last link, in a normal app, is Android's own handler, which reports the crash to the system and then ends the process.</strong> The Java documentation for <code>Thread.UncaughtExceptionHandler</code> describes the first step: when a thread is about to end because of an uncaught exception, the runtime asks the thread for its handler and calls that handler's <code>uncaughtException</code> method with the thread and the exception.</p>
+<p>The Android Open Source Project shows what the default handler does. At startup, <code>RuntimeInit</code> installs a logging step that runs before any handler and writes the familiar <code>FATAL EXCEPTION</code> block to the log, and a default handler called <code>KillApplicationHandler</code>. That handler calls <code>handleApplicationCrash</code> on the activity manager, with the comment "Bring up crash dialog, wait for it to be dismissed", and then ends the process with <code>Process.killProcess</code> and <code>System.exit(10)</code>.</p>
+<p>Crash reporting libraries fit into this chain. A library such as an app's own crash reporter usually saves the current default handler, installs itself, records the crash, and then calls the saved handler so Android still sees the crash. Inside a cloner, the copied app's reporter does exactly the same thing, and the handler it calls at the end is the one in the cloner's process.</p>
+
+<h2 id="what-duo-clone-changed">What does Duo Clone 0.1.70 do instead?</h2>
+<p><strong>In processes that run a copy, Duo Clone puts its own handler at the end of the chain, in the place of Android's default, and that handler closes the copy on Duo Clone's terms.</strong> The copied app's own handlers still run first, so its crash reporter records the crash as it would on a normal install. Duo Clone's own process keeps Android's standard handler. When the end of the chain is reached in a copy, Duo Clone:</p>
+<ol>
+<li>sends a crash report, only if the user has allowed crash reports, in the prompt Duo Clone shows or with <i>Send crash logs</i> in Settings, marked as a crash of the copied app rather than of Duo Clone;</li>
+<li>leaves a mark for its opening screen, so a copy that crashes while it is still starting is still explained as a crash there: "The app closed before it finished opening. Try again.", or, if it keeps happening, "Some apps do not run in Duo Clone.";</li>
+<li>shows the notice, but only if the copy had a screen visible when it crashed;</li>
+<li>closes the copy's screens, so Android does not try to bring them back in a new process;</li>
+<li>ends the copy's process.</li>
+</ol>
+<p>The notice names the copy by the name the user gave it, or by the app's name. For a copy in Private Space it shows no name and reads "The app stopped". Reopen starts the copy again through the normal launch path, and Close dismisses the notice. A copy that crashes in the background, with no screen open, ends quietly.</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th scope="col">For a crash in a copy</th><th scope="col">Before 0.1.70</th><th scope="col">Duo Clone 0.1.70</th></tr></thead>
+<tbody>
+<tr><th scope="row">Name the user sees</th><td>Duo Clone, when Android shows its crash dialog</td><td>The copy, in Duo Clone's notice with Reopen</td></tr>
+<tr><th scope="row">The copied app's own crash reporter</th><td>Runs</td><td>Runs, before Duo Clone's handler</td></tr>
+<tr><th scope="row">Exit reason Android records</th><td><code>REASON_CRASH</code></td><td><code>REASON_SIGNALED</code></td></tr>
+<tr><th scope="row">Duo Clone's crash report, with consent</th><td>A crash of Duo Clone</td><td>A crash of the copied app</td></tr>
+</tbody>
+</table>
+</div>
+<p>Each step is wrapped so that a failure in one of them does not stop the next, and a timer ends the process within a few seconds if any step hangs. A second crash during this work, for example from another thread, does not start the sequence again. Android's own handler guards against the same loop with a flag, for the same reason.</p>
+
+<h2 id="tested">How was the new crash handling tested?</h2>
+<p><strong>The change was tested on an Android 11 emulator by crashing a copy of a clock app from the command line with <code>adb shell am crash</code>, which forces the target process to throw.</strong> The notice appeared with the copy's name, Reopen opened the copy again, and the notice still fit at double font size. Android recorded the exit of the copy's process with the reason <code>REASON_SIGNALED</code>, the reason the <code>ApplicationExitInfo</code> documentation gives for a process that died from an OS signal, instead of <code>REASON_CRASH</code>, the reason for an unhandled exception in Java code. The crash still belongs to the copied app: its own crash reporter records it, and with the user's consent Duo Clone reports it as a crash of that app.</p>
+<p>That difference matters to anyone who reads exit reasons. Duo Clone's opening screen uses them to decide whether a copy that disappeared while starting crashed or was killed for memory, which is why the cloner writes its own mark before the process ends instead of relying on the exit reason alone.</p>
+
+<h2 id="limits">What does Duo Clone's crash handling not cover?</h2>
+<p><strong>Duo Clone's crash handling in copies covers uncaught exceptions in Java or Kotlin code; a crash in native code and an app that stops responding still go through Android's own handling.</strong> Native crashes end the process through a signal, not through the handler chain, and an app that stops responding is handled by Android's ANR process. Duo Clone also cannot fix the bug inside the copied app. If a copy keeps crashing, the useful steps are the ones in <a href="https://duoclone.com/support/#troubleshooting">Duo Clone's help for a copy that will not open or keeps closing</a>, and turning on crash reports so the cause can be found.</p>
+<p>Duo Clone's own crash reports leave the phone only when the user has allowed them; a crash reporter built into the copied app follows that app's own rules. As the Duo Clone changelog for 0.1.70 puts it, the visible change is small: "When a cloned app stops, Duo Clone tells you and offers to reopen it."</p>
+
+<h2 id="for-developers">What should other developers take from this?</h2>
+<p><strong>If your app hosts other apps' code, decide what happens at the end of the uncaught exception chain in those processes instead of leaving it to the default handler, which can only name your app.</strong> Keep the guest app's own handlers in front of yours so its crash reporting keeps working, close its screens before the process ends so the system does not relaunch them into the same crash, guard the sequence against re-entry and hangs, and tell the user which app stopped. If you read <code>ApplicationExitInfo</code> to explain exits, remember that a process you end yourself is recorded as signaled, not as a crash.</p>
+
+<section class="sources sheet" aria-labelledby="sources">
+<h2 id="sources">Sources</h2>
+<ul>
+<li>Duo Clone <a href="../../changelog/#v0-1-70">changelog, version 0.1.70</a> (14 December 2026): the crash notice with Reopen.</li>
+<li>Android Developers, <a href="https://developer.android.com/topic/performance/vitals/crash">Crashes</a>: Android terminates the process and shows a dialog that the app has stopped (last updated 16 November 2026, read 14 December 2026).</li>
+<li>Android Developers, <a href="https://developer.android.com/reference/java/lang/Thread.UncaughtExceptionHandler">Thread.UncaughtExceptionHandler</a>: how the runtime calls the handler of a thread that ends with an uncaught exception (last updated 4 December 2026, read 14 December 2026).</li>
+<li>Android Developers, <a href="https://developer.android.com/reference/android/app/ApplicationExitInfo">ApplicationExitInfo</a>: <code>REASON_CRASH</code> and <code>REASON_SIGNALED</code> (last updated 4 December 2026, read 14 December 2026).</li>
+<li>Android Open Source Project, <a href="https://android.googlesource.com/platform/frameworks/base/+/refs/heads/main/core/java/com/android/internal/os/RuntimeInit.java">RuntimeInit.java</a>: the logging step and <code>KillApplicationHandler</code> (main branch, read 14 December 2026).</li>
+<li>Android Open Source Project, <a href="https://android.googlesource.com/platform/frameworks/base/+/refs/heads/main/services/core/java/com/android/server/am/AppErrors.java">AppErrors.java</a>: when the crash dialog is shown, on a repeated crash or with the first-crash setting (main branch, read 14 December 2026).</li>
+</ul>
+</section>
