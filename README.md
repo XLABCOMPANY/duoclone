@@ -40,10 +40,12 @@ Good to know: apps that ask not to run in a virtual space cannot be cloned, incl
 
 ## Latest release
 
-**Version 0.1.71 (build 80), 14 December 2026**
+**Version 0.1.73 (build 82), 15 December 2026**
 
-- Google sign-in no longer closes clones of some apps, such as TikTok.
-- In the APK build, Gmail clones now show your Google account.
+- The Unlimited plan now has no limit on accounts.
+- Fewer freezes and crashes in cloned apps.
+- Report a problem now has an Other choice.
+- Plans now show how many extra accounts they add.
 - Other fixes and improvements.
 
 The full list for this version is in the changelog.
