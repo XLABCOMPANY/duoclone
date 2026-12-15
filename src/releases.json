@@ -1,5 +1,28 @@
 [
   {
+    "version": "0.1.73",
+    "build": 82,
+    "date": "15 December 2026",
+    "items": [
+      "The Unlimited plan now has no limit on accounts.",
+      "Fewer freezes and crashes in cloned apps.",
+      "Report a problem now has an Other choice.",
+      "Plans now show how many extra accounts they add.",
+      "Other fixes and improvements."
+    ]
+  },
+  {
+    "version": "0.1.72",
+    "build": 81,
+    "date": "15 December 2026",
+    "items": [
+      "Fixed missing notifications in cloned apps.",
+      "Photos and images now load in more cloned apps.",
+      "Clones of an app you uninstalled keep their name and icon.",
+      "Other fixes and improvements."
+    ]
+  },
+  {
     "version": "0.1.71",
     "build": 80,
     "date": "14 December 2026",
