@@ -1,5 +1,51 @@
 [
   {
+    "version": "0.1.77",
+    "build": 86,
+    "date": "19 December 2026",
+    "items": [
+      "Fixed websites that did not load in Chrome clones on Android 17.",
+      "Duo Space is now at the top of Home.",
+      "You can send a diagnostic log from the clone badge.",
+      "Back returns to the right screen in more cases.",
+      "Fixes for calls in clones with App lock.",
+      "Fixes for Google accounts in 32-bit clones.",
+      "Other fixes and improvements."
+    ]
+  },
+  {
+    "version": "0.1.76",
+    "build": 85,
+    "date": "18 December 2026",
+    "items": [
+      "Duo Space can show one app with its clones from all your accounts.",
+      "All clones in Duo Space shows the clones from all your accounts, grouped by app.",
+      "Duo Space is now at the top of the clone list.",
+      "Other fixes and improvements."
+    ]
+  },
+  {
+    "version": "0.1.75",
+    "build": 84,
+    "date": "18 December 2026",
+    "items": [
+      "App lock now also protects clones that open from a notification or recent apps.",
+      "All accounts in Duo Space shows the clones from all your accounts, grouped by app.",
+      "The app list in Add app shows faster.",
+      "Other fixes and improvements."
+    ]
+  },
+  {
+    "version": "0.1.74",
+    "build": 83,
+    "date": "16 December 2026",
+    "items": [
+      "Add copy in a clone's menu makes another copy of the same app.",
+      "Names of new copies no longer repeat a number.",
+      "Other fixes and improvements."
+    ]
+  },
+  {
     "version": "0.1.73",
     "build": 82,
     "date": "15 December 2026",

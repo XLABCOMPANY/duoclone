@@ -40,12 +40,14 @@ Good to know: apps that ask not to run in a virtual space cannot be cloned, incl
 
 ## Latest release
 
-**Version 0.1.73 (build 82), 15 December 2026**
+**Version 0.1.77 (build 86), 19 December 2026**
 
-- The Unlimited plan now has no limit on accounts.
-- Fewer freezes and crashes in cloned apps.
-- Report a problem now has an Other choice.
-- Plans now show how many extra accounts they add.
+- Fixed websites that did not load in Chrome clones on Android 17.
+- Duo Space is now at the top of Home.
+- You can send a diagnostic log from the clone badge.
+- Back returns to the right screen in more cases.
+- Fixes for calls in clones with App lock.
+- Fixes for Google accounts in 32-bit clones.
 - Other fixes and improvements.
 
 The full list for this version is in the changelog.
