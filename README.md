@@ -40,15 +40,12 @@ Good to know: apps that ask not to run in a virtual space cannot be cloned, incl
 
 ## Latest release
 
-**Version 0.1.78 (build 87), 19 December 2026**
+**Version 0.2.0 (build 88), 19 December 2026**
 
-- Fixed new tabs that stayed blank in Chrome clones with many tabs.
-- Fixed Telegram X and other apps that closed at start in clones on Android 16 and newer.
-- Fixed: a cloned app could open the wrong screen after it was closed in the background.
-- Home shows a notice when Coins are added.
-- You can add up to 4 photos to a report.
-- You can share an idea in Send feedback.
-- Other fixes and improvements.
+- Open all: open the copies in an account one after another.
+- Proxies: set a SOCKS5, HTTP or HTTPS proxy for an account. This needs Plus, Unlimited or the one-time Proxies purchase.
+- VPN apps now work in copies. A VPN covers the copies of one account.
+- Fixes for apps that stop or behave wrongly in copies.
 
 The full list for this version is in the changelog.
 
