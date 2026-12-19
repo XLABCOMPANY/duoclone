@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://xlabcompany.github.io/duoclone/"><img src="https://img.shields.io/badge/developer%20page-xlabcompany.github.io%2Fduoclone-00a95c" alt="Developer page"></a>
-  <img src="https://img.shields.io/badge/platform-Android%206%20to%2016-0e2a1f" alt="Platform: Android 6 to 16">
+  <img src="https://img.shields.io/badge/platform-Android%206%20to%2017-0e2a1f" alt="Platform: Android 6 to 17">
   <a href="https://play.google.com/store/apps/details?id=com.xlab.duoclone&amp;referrer=utm_source%3Dgithub.com%26utm_medium%3Dweb%26utm_campaign%3Dduoclone%26utm_content%3Dbadge"><img src="https://img.shields.io/badge/official%20channel-Google%20Play-ff48b0" alt="Official channel: Google Play"></a>
 </p>
 
