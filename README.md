@@ -40,14 +40,14 @@ Good to know: apps that ask not to run in a virtual space cannot be cloned, incl
 
 ## Latest release
 
-**Version 0.1.77 (build 86), 19 December 2026**
+**Version 0.1.78 (build 87), 19 December 2026**
 
-- Fixed websites that did not load in Chrome clones on Android 17.
-- Duo Space is now at the top of Home.
-- You can send a diagnostic log from the clone badge.
-- Back returns to the right screen in more cases.
-- Fixes for calls in clones with App lock.
-- Fixes for Google accounts in 32-bit clones.
+- Fixed new tabs that stayed blank in Chrome clones with many tabs.
+- Fixed Telegram X and other apps that closed at start in clones on Android 16 and newer.
+- Fixed: a cloned app could open the wrong screen after it was closed in the background.
+- Home shows a notice when Coins are added.
+- You can add up to 4 photos to a report.
+- You can share an idea in Send feedback.
 - Other fixes and improvements.
 
 The full list for this version is in the changelog.

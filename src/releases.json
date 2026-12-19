@@ -1,5 +1,19 @@
 [
   {
+    "version": "0.1.78",
+    "build": 87,
+    "date": "19 December 2026",
+    "items": [
+      "Fixed new tabs that stayed blank in Chrome clones with many tabs.",
+      "Fixed Telegram X and other apps that closed at start in clones on Android 16 and newer.",
+      "Fixed: a cloned app could open the wrong screen after it was closed in the background.",
+      "Home shows a notice when Coins are added.",
+      "You can add up to 4 photos to a report.",
+      "You can share an idea in Send feedback.",
+      "Other fixes and improvements."
+    ]
+  },
+  {
     "version": "0.1.77",
     "build": 86,
     "date": "19 December 2026",
