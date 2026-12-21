@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.2.2",
+    "build": 90,
+    "date": "21 December 2026",
+    "items": [
+      "The video countdown shows on the Coins page and in the Duo Space sheet.",
+      "A short animation shows when Coins are added.",
+      "My Clones: Select all and Deselect all are now words.",
+      "Fixes for proxies.",
+      "32-bit apps with split files now open."
+    ]
+  },
+  {
     "version": "0.2.1",
     "build": 89,
     "date": "21 December 2026",

@@ -40,14 +40,13 @@ Good to know: apps that ask not to run in a virtual space cannot be cloned, incl
 
 ## Latest release
 
-**Version 0.2.1 (build 89), 21 December 2026**
+**Version 0.2.2 (build 90), 21 December 2026**
 
-- Open all: open the copies in an account one after another.
-- Proxies: set a SOCKS5, HTTP or HTTPS proxy for an account. This needs Plus, Unlimited or the one-time Proxies purchase. A gift code for Plus or Unlimited includes proxies. Plus days from invites include them too. Proxies from a gift code or from invite days end when the plan or the days end.
-- VPN apps now work in copies. A VPN covers the copies of one account.
-- Notifications use the app language.
-- Fixed a fault that could stop the internet of clones after a proxy was saved.
-- Fixes for apps that stop or behave wrongly in copies.
+- The video countdown shows on the Coins page and in the Duo Space sheet.
+- A short animation shows when Coins are added.
+- My Clones: Select all and Deselect all are now words.
+- Fixes for proxies.
+- 32-bit apps with split files now open.
 
 The full list for this version is in the changelog.
 
