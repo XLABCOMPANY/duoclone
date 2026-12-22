@@ -12,6 +12,25 @@
     ]
   },
   {
+    "version": "0.2.4",
+    "build": 92,
+    "date": "22 December 2026",
+    "items": [
+      "Browsers load web pages in copies again.",
+      "The copy badge now reaches the screen edge in full-screen games."
+    ]
+  },
+  {
+    "version": "0.2.3",
+    "build": 91,
+    "date": "22 December 2026",
+    "items": [
+      "Back up and restore many copies at once in one file.",
+      "Each copy sees only its own notifications, files and running apps.",
+      "Fixes for apps that stopped in copies on Android 11, 12, 13, 15 and 17."
+    ]
+  },
+  {
     "version": "0.2.2",
     "build": 90,
     "date": "21 December 2026",
