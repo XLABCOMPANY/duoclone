@@ -40,13 +40,13 @@ Good to know: apps that ask not to run in a virtual space cannot be cloned, incl
 
 ## Latest release
 
-**Version 0.2.2 (build 90), 21 December 2026**
+**Version 0.2.5 (build 93), 23 December 2026**
 
-- The video countdown shows on the Coins page and in the Duo Space sheet.
-- A short animation shows when Coins are added.
-- My Clones: Select all and Deselect all are now words.
-- Fixes for proxies.
-- 32-bit apps with split files now open.
+- Copies can share files and photos with other apps.
+- Proxies: SOCKS4 is supported. New accounts can get the next unused proxy from your list automatically. Proxies need Plus, Unlimited or the one-time Proxies purchase.
+- Waits, such as the wait for the next coin video, show a countdown.
+- You can add your email to a diagnostic log, so we can reply to you.
+- Fixes for apps in copies, also on Android 7. Notifications open the right screen in a copy.
 
 The full list for this version is in the changelog.
 
